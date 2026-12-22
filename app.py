@@ -3,7 +3,7 @@ import matplotlib.pyplot as plt
 from shapes import from_coordinates, regular_polygon
 from utils import translate, rotate, scale, reflect
 
-st.title("Coordinate Geometry Shape Builder")
+st.title("Shape Builder App")
 
 shape_type = st.selectbox("Choose Shape Type", ["User Coordinates", "Regular Polygon"])
 
