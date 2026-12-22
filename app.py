@@ -4,6 +4,9 @@ from shapes import from_coordinates, regular_polygon
 from utils import translate, rotate, scale, reflect
 
 st.title("Shape Builder App")
+def main():
+    st.header("App Version 1")
+    st.write("This is version 1 of the Coordinate Geometry App.")
 
 shape_type = st.selectbox("Choose Shape Type", ["User Coordinates", "Regular Polygon"])
 

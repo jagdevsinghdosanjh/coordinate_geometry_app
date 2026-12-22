@@ -5,6 +5,10 @@ import numpy as np
 from shapes import from_coordinates, regular_polygon
 from utils import translate, rotate, scale, reflect
 
+def main():
+     st.header("App Version 2")
+     st.write("This is version 2 with updated UI.")
+
 # -----------------------------
 # Sidebar – Input Controls
 # -----------------------------
